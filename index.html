@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sadaya Group Business Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">S</div>
+        <div>
+          <b>SADAYA GROUP</b>
+          <small>Business Management</small>
+        </div>
+      </div>
+
+      <nav>
+        <button class="nav active" data-page="dashboard">▦ Dashboard</button>
+        <button class="nav" data-page="sales">＋ Penjualan</button>
+        <button class="nav" data-page="products">▣ Produk</button>
+        <button class="nav" data-page="hpp">⌗ HPP</button>
+        <button class="nav" data-page="orders">▤ Pesanan</button>
+        <button class="nav" data-page="finance">◈ Keuangan</button>
+        <button class="nav" data-page="reports">▥ Laporan</button>
+        <button class="nav" data-page="units">❖ Unit Bisnis</button>
+      </nav>
+
+      <div class="side-foot">SGBMS · Web v1.0 (GitHub Pages)</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <span class="eyebrow">WORKSPACE</span>
+          <h1 id="pageTitle">Dashboard</h1>
+        </div>
+        <div class="userbox">
+          <span id="userName">Admin · SUPER_ADMIN</span>
+          <span class="avatar">S</span>
+        </div>
+      </header>
+
+      <section class="toolbar">
+        <label>
+          Unit bisnis
+          <select id="unitSelect"></select>
+        </label>
+
+        <div class="toolbar-actions">
+          <span id="status" class="badge-online">Penyimpanan Lokal Aktif</span>
+          <button type="button" class="btn-outline" id="btnExport">Export JSON</button>
+          <button type="button" class="btn-outline" id="btnReset">Reset Data Contoh</button>
+        </div>
+      </section>
+
+      <section id="content"></section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
